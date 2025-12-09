@@ -15,7 +15,8 @@ export default function MovieDetails() {
 
   useEffect(() => {
     fetchMovieDetails();
-  }, []);
+}, [fetchMovieDetails]);
+
 
   if (!movie) return <h2>Loading...</h2>;
 
